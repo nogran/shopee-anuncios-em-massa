@@ -1,0 +1,466 @@
+{
+  "kind": "basic",
+  "first_row": 7,
+  "last_row": 1006,
+  "fields": [
+    {
+      "column": "A",
+      "id": "ps_category",
+      "descriptor": "ps_category|0|0",
+      "name": "Categoria",
+      "requirement": "Opcional",
+      "help": "Escolha o código de categoria apropriada para cada produto. Um código de categoria preciso aumentaria os resultados da pesquisa",
+      "constraint": "Escolha o ID da categoria desejada na Árvore de Categorias na Central do Vendedor ou o sistema recomendará a categoria para seus produtos."
+    },
+    {
+      "column": "B",
+      "id": "ps_product_name",
+      "descriptor": "ps_product_name|1|0",
+      "name": "Nome do Produto",
+      "requirement": "Obrigatório",
+      "help": "O nome do produto deve incluir a marca e o modelo do produto. Evite usar palavras-chave irrelevantes, que podem resultar na exclusão da seu produto.",
+      "constraint": "Insira 2 a 120 caracteres para o nome do produto."
+    },
+    {
+      "column": "C",
+      "id": "ps_product_description",
+      "descriptor": "ps_product_description|1|0",
+      "name": "Descrição do Produto",
+      "requirement": "Obrigatório",
+      "help": "A descrição do produto pode ser uma parte essencial para melhorar a qualidade das informações do produto na visão dos compradores; evite usar palavras irrelevantes e proibidas.",
+      "constraint": "Por favor, insira 10 para 5000 caracteres para obter uma descrição do produto."
+    },
+    {
+      "column": "D",
+      "id": "ps_sku_parent_short",
+      "descriptor": "ps_sku_parent_short|0|0",
+      "name": "SKU principal",
+      "requirement": "Opcional",
+      "help": "O SKU principal será usado para localizar produtos principais. \nÉ recomendado que você não duplique o SKU principal em sua loja.",
+      "constraint": "Insira de 1 a 100 caracteres para o sku principal."
+    },
+    {
+      "column": "E",
+      "id": "et_title_variation_integration_no",
+      "descriptor": "et_title_variation_integration_no|0|0",
+      "name": "Número de Integração de Variação",
+      "requirement": "Condicional obrigatório",
+      "help": "Obrigatório para produtos com variação. Você pode usar isso como uma chave exclusiva para um produto pai e todas as suas variações.",
+      "constraint": "Insira 1 a 100 caracteres para definir número de integração de variação."
+    },
+    {
+      "column": "F",
+      "id": "et_title_variation_1",
+      "descriptor": "et_title_variation_1|0|0",
+      "name": "Nome da Variação 1",
+      "requirement": "Condicional obrigatório",
+      "help": "Por favor, indique o nome da primeira variação, se aplicável.",
+      "constraint": "Insira de 1 a 30 caracteres para variação do nome."
+    },
+    {
+      "column": "G",
+      "id": "et_title_option_for_variation_1",
+      "descriptor": "et_title_option_for_variation_1|0|0",
+      "name": "Opção para Variação 1",
+      "requirement": "Condicional obrigatório",
+      "help": "Indique os dados da primeira variação.",
+      "constraint": "Insira de 1 a 30 caracteres para opção do nome."
+    },
+    {
+      "column": "H",
+      "id": "et_title_image_per_variation",
+      "descriptor": "et_title_image_per_variation|0|3",
+      "name": "Imagem por Variação",
+      "requirement": "Condicional obrigatório",
+      "help": "Faça o upload de uma imagem por variação, de acordo com os dados da variação na primeira variação.",
+      "constraint": "Insira o link URL da imagem do produto."
+    },
+    {
+      "column": "I",
+      "id": "et_title_variation_2",
+      "descriptor": "et_title_variation_2|0|0",
+      "name": "Nome da Variação 2",
+      "requirement": "Condicional obrigatório",
+      "help": "Por favor, indique o nome da segunda variação, se aplicável.",
+      "constraint": "Insira de 1 a 30 caracteres para variação do nome."
+    },
+    {
+      "column": "J",
+      "id": "et_title_option_for_variation_2",
+      "descriptor": "et_title_option_for_variation_2|0|0",
+      "name": "Opção para Variação 2",
+      "requirement": "Condicional obrigatório",
+      "help": "Indique os dados da segunda variação.",
+      "constraint": "Insira de 1 a 30 caracteres para opção do nome."
+    },
+    {
+      "column": "K",
+      "id": "ps_price",
+      "descriptor": "ps_price|1|1",
+      "name": "Preço",
+      "requirement": "Obrigatório",
+      "help": "Insira o preço do seu produto na moeda local (R$). Apenas número positivo será aceito.",
+      "constraint": "Insira de1.00 a 100000.00 para o preço do produto. O preço do sku mais caro dividido pelo preço do limite de sku mais barato: 4.00"
+    },
+    {
+      "column": "L",
+      "id": "ps_stock",
+      "descriptor": "ps_stock|0|1",
+      "name": "Estoque",
+      "requirement": "Condicional obrigatório",
+      "help": "Insira o estoque do seu produto, apenas um número inteiro positivo será aceito.",
+      "constraint": "Insira 0 a 10000000 para o estoque do produto."
+    },
+    {
+      "column": "M",
+      "id": "ps_sku_short",
+      "descriptor": "ps_sku_short|0|0",
+      "name": "SKU da Variação",
+      "requirement": "Opcional",
+      "help": "SKU é um identificador exclusivo para cada variação do produto. É recomendado que você não duplique SKU em sua loja.",
+      "constraint": "Favor, Insira menos de 100 caracteres para referência do sku."
+    },
+    {
+      "column": "N",
+      "id": "ps_new_size_chart",
+      "descriptor": "ps_new_size_chart|0|1",
+      "name": "Template da Tabela de Medidas",
+      "requirement": "Condicional obrigatório",
+      "help": "Insira o ID do template da tabela de medidas. Você encontra o ID na lista de templates de tabela de medidas.",
+      "constraint": "Insira o ID do template da tabela de medidas."
+    },
+    {
+      "column": "O",
+      "id": "et_title_size_chart",
+      "descriptor": "et_title_size_chart|0|3",
+      "name": "Imagem de Tamanhos",
+      "requirement": "Condicional obrigatório",
+      "help": "Você precisa preencher apenas o template da tabela de medidas ou a imagem de tamanhos. Se preencher ambos, apenas o template será mantido.",
+      "constraint": "Insira o link aqui.\nTamanho: Máximo de 2Mb, a resolução não deve exceder 1280x1280px\nFormato: PDF, JPG, PNG"
+    },
+    {
+      "column": "P",
+      "id": "ps_gtin_code",
+      "descriptor": "ps_gtin_code|0|0",
+      "name": "GTIN (EAN)",
+      "requirement": "Opcional",
+      "help": "GTIN é um identificador para itens comerciais, desenvolvido pela organização internacional GS1.\nEsse identificador tem de 8 a 14 dígitos. Os tipos mais comuns são UPC, EAN, JAN e ISBN.",
+      "constraint": "Por favor adicione de 8 a 14 números."
+    },
+    {
+      "column": "Q",
+      "id": "sl_tool_mass_upload_compatibility_title",
+      "descriptor": "sl_tool_mass_upload_compatibility_title|0|0",
+      "name": "IDs de compatibilidade",
+      "requirement": "Opcional",
+      "help": "Insira os IDs da marca, modelo, ano e versão compatíveis com seu produto no seguinte modelo: [ID da marca 1, ID do modelo 1, ID do ano 1, ID da versão 1]; [ID da marca 2, ID do modelo 2, ID do ano 2, ID da versão 2]. Exemplo: [1234,4567,7899,5432];[6789,6788,5433,7889]",
+      "constraint": ""
+    },
+    {
+      "column": "R",
+      "id": "ps_item_cover_image",
+      "descriptor": "ps_item_cover_image|0|3",
+      "name": "Imagem de capa",
+      "requirement": "Opcional",
+      "help": "Faça upload do URL da imagem principal do seu produto. A imagem não pode ser duplicada com outros anúncios em sua loja. Observe que este campo de imagem é obrigatório antes que um anúncio possa ser publicado, mas você pode escolher fazer o upload da imagem mais tarde na ferramenta de atributo",
+      "constraint": "\"Tamanho: máx. 2MB para cada imagem. Formato aceito: JPG, JPEG, PNG. Dimensão sugerida: 1 x 1 px\""
+    },
+    {
+      "column": "S",
+      "id": "ps_item_image_1",
+      "descriptor": "ps_item_image_1|0|3",
+      "name": "Imagem do produto 1",
+      "requirement": "Opcional",
+      "help": "Insira a URL da imagem deste produto",
+      "constraint": "\"Tamanho: máx. 2MB para cada imagem. Formato aceito: JPG, JPEG, PNG. Dimensão sugerida: 1 x 1 px\""
+    },
+    {
+      "column": "T",
+      "id": "ps_item_image_2",
+      "descriptor": "ps_item_image_2|0|3",
+      "name": "Imagem do produto 2",
+      "requirement": "Opcional",
+      "help": "Insira a URL da imagem deste produto",
+      "constraint": "\"Tamanho: máx. 2MB para cada imagem. Formato aceito: JPG, JPEG, PNG. Dimensão sugerida: 1 x 1 px\""
+    },
+    {
+      "column": "U",
+      "id": "ps_item_image_3",
+      "descriptor": "ps_item_image_3|0|3",
+      "name": "Imagem do produto 3",
+      "requirement": "Opcional",
+      "help": "Insira a URL da imagem deste produto",
+      "constraint": "\"Tamanho: máx. 2MB para cada imagem. Formato aceito: JPG, JPEG, PNG. Dimensão sugerida: 1 x 1 px\""
+    },
+    {
+      "column": "V",
+      "id": "ps_item_image_4",
+      "descriptor": "ps_item_image_4|0|3",
+      "name": "Imagem do produto 4",
+      "requirement": "Opcional",
+      "help": "Insira a URL da imagem deste produto",
+      "constraint": "\"Tamanho: máx. 2MB para cada imagem. Formato aceito: JPG, JPEG, PNG. Dimensão sugerida: 1 x 1 px\""
+    },
+    {
+      "column": "W",
+      "id": "ps_item_image_5",
+      "descriptor": "ps_item_image_5|0|3",
+      "name": "Imagem do produto 5",
+      "requirement": "Opcional",
+      "help": "Insira a URL da imagem deste produto",
+      "constraint": "\"Tamanho: máx. 2MB para cada imagem. Formato aceito: JPG, JPEG, PNG. Dimensão sugerida: 1 x 1 px\""
+    },
+    {
+      "column": "X",
+      "id": "ps_item_image_6",
+      "descriptor": "ps_item_image_6|0|3",
+      "name": "Imagem do produto 6",
+      "requirement": "Opcional",
+      "help": "Insira a URL da imagem deste produto",
+      "constraint": "\"Tamanho: máx. 2MB para cada imagem. Formato aceito: JPG, JPEG, PNG. Dimensão sugerida: 1 x 1 px\""
+    },
+    {
+      "column": "Y",
+      "id": "ps_item_image_7",
+      "descriptor": "ps_item_image_7|0|3",
+      "name": "Imagem do produto 7",
+      "requirement": "Opcional",
+      "help": "Insira a URL da imagem deste produto",
+      "constraint": "\"Tamanho: máx. 2MB para cada imagem. Formato aceito: JPG, JPEG, PNG. Dimensão sugerida: 1 x 1 px\""
+    },
+    {
+      "column": "Z",
+      "id": "ps_item_image_8",
+      "descriptor": "ps_item_image_8|0|3",
+      "name": "Imagem do produto 8",
+      "requirement": "Opcional",
+      "help": "Insira a URL da imagem deste produto",
+      "constraint": "\"Tamanho: máx. 2MB para cada imagem. Formato aceito: JPG, JPEG, PNG. Dimensão sugerida: 1 x 1 px\""
+    },
+    {
+      "column": "AA",
+      "id": "ps_weight",
+      "descriptor": "ps_weight|1|1",
+      "name": "Peso",
+      "requirement": "Obrigatório",
+      "help": "Insira o peso do seu produto. Apenas números positivos serão aceitos. Nota: dados incorretos de peso podem alterar o valor do fete e causar recusa da entrega pelos parceiros logísticos. É possível configurar a nível de variação.",
+      "constraint": "Insira 0.00 a 100000.00 para o peso do produto."
+    },
+    {
+      "column": "AB",
+      "id": "ps_length",
+      "descriptor": "ps_length|0|1",
+      "name": "Comprimento",
+      "requirement": "Condicional obrigatório",
+      "help": "Preencha todas as dimensões. As dimensões serão usadas para calcular o frete. É possível configurar a nível de variação.",
+      "constraint": "Insira 0 a 10000000 para o comprimento do produto."
+    },
+    {
+      "column": "AC",
+      "id": "ps_width",
+      "descriptor": "ps_width|0|1",
+      "name": "Largura",
+      "requirement": "Condicional obrigatório",
+      "help": "Insira a largura do seu produto. Apenas valores positivos ou 0 serão aceitos. Nota: dados incorretos podem alterar o valor do fete e causar recusa da entrega pelos parceiros logísticos. É possível configurar a nível de variação.",
+      "constraint": "Insira 0 a 10000000 para a largura do produto."
+    },
+    {
+      "column": "AD",
+      "id": "ps_height",
+      "descriptor": "ps_height|0|1",
+      "name": "Altura",
+      "requirement": "Condicional obrigatório",
+      "help": "Insira a altura do seu produto. Apenas valores positivos ou 0 serão aceitos. Nota: dados incorretos podem alterar o valor do fete e causar recusa da entrega pelos parceiros logísticos. É possível configurar a nível de variação.",
+      "constraint": "Insira 0 a 10000000 para a altura do produto."
+    },
+    {
+      "column": "AE",
+      "id": "channel_id.90003",
+      "descriptor": "channel_id.90003|0|0",
+      "name": "Correios",
+      "requirement": "Condicional obrigatório",
+      "help": "The system automatically sets according to channel conditions.",
+      "constraint": "Correios canal tem uma restrição de preço máximo, o preço do item não pode ser maior que BRL1000000.00."
+    },
+    {
+      "column": "AF",
+      "id": "ps_product_pre_order_dts",
+      "descriptor": "ps_product_pre_order_dts|0|1",
+      "name": "Prazo de Postagem para Encomenda",
+      "requirement": "Opcional",
+      "help": "Prazo de Postagem para encomendas indica os dias necessários para o envio de um produto como encomenda. Se você deixar em branco, o prazo de postagem será definido como 2 dias por padrão.",
+      "constraint": "Consulte a folha “Prazo de Postagem para pré-venda” para verificar o prazo válido. Você também pode verificar a Árvore de Categoria na Central do Vendedor para mapear ID da Categoria com nome da Categoria."
+    },
+    {
+      "column": "AG",
+      "id": "ps_invoice_ncm",
+      "descriptor": "ps_invoice_ncm|0|0",
+      "name": "NCM",
+      "requirement": "Condicional obrigatório",
+      "help": "Nomenclatura Comum do Mercosul, é uma convenção entre os países membros do Mercosul para reconhecer facilmente bens, serviços e fatores produtivos negociados entre si",
+      "constraint": "Insira um número de 8 dígitos para o NCM"
+    },
+    {
+      "column": "AH",
+      "id": "ps_invoice_cfop_same",
+      "descriptor": "ps_invoice_cfop_same|0|0",
+      "name": "CFOP (Mesmo Estado)",
+      "requirement": "Condicional obrigatório",
+      "help": "Código Fiscal de Operações e Prestações para pedidos cujo vendedor e comprador estejam no mesmo estado. Identifica uma operação específica por categoria no momento da emissão da NF-e",
+      "constraint": "Escolha uma das sugestões"
+    },
+    {
+      "column": "AI",
+      "id": "ps_invoice_cfop_diff",
+      "descriptor": "ps_invoice_cfop_diff|0|0",
+      "name": "CFOP (Outro Estado)",
+      "requirement": "Condicional obrigatório",
+      "help": "Código Fiscal de Operações e Prestações para pedidos que vendedor e comprador estejam em estados diferentes. Identifica uma operação específica por categoria no momento da emissão da NF-e",
+      "constraint": "Escolha uma das sugestões"
+    },
+    {
+      "column": "AJ",
+      "id": "ps_invoice_origin",
+      "descriptor": "ps_invoice_origin|0|0",
+      "name": "Origem",
+      "requirement": "Condicional obrigatório",
+      "help": "Origem do produto",
+      "constraint": "Escolha uma das sugestões"
+    },
+    {
+      "column": "AK",
+      "id": "ps_invoice_csosn",
+      "descriptor": "ps_invoice_csosn|0|0",
+      "name": "CSOSN",
+      "requirement": "Condicional obrigatório",
+      "help": "Código de Situação Operacional do Simples Nacional, código de atuação societária para identificação da procedência da mercadoria e regime de tributação das operações",
+      "constraint": "Escolha uma das sugestões"
+    },
+    {
+      "column": "AL",
+      "id": "ps_invoice_cest",
+      "descriptor": "ps_invoice_cest|0|0",
+      "name": "CEST",
+      "requirement": "Condicional obrigatório",
+      "help": "Insira o CEST de acordo com o NCM",
+      "constraint": "Insira um CEST válido"
+    },
+    {
+      "column": "AM",
+      "id": "ps_invoice_measure_unit",
+      "descriptor": "ps_invoice_measure_unit|0|0",
+      "name": "Unidade de Medida",
+      "requirement": "Condicional obrigatório",
+      "help": "Insira uma unidade de medida válida",
+      "constraint": "Insira um valor de unidade de medida válida"
+    },
+    {
+      "column": "AN",
+      "id": "ps_pis_cofins_cst_default",
+      "descriptor": "ps_pis_cofins_cst_default|0|0",
+      "name": "CST PIS/Cofins",
+      "requirement": "Condicional obrigatório",
+      "help": "Selecione um dos números da lista",
+      "constraint": ""
+    },
+    {
+      "column": "AO",
+      "id": "ps_federal_state_taxes_default",
+      "descriptor": "ps_federal_state_taxes_default|0|0",
+      "name": "% total de tributos federais, estaduais e municipais",
+      "requirement": "Condicional obrigatório",
+      "help": "Insira a porcentagem total da combinação de tributos federais, estaduais e municipais utilizando até dois décimos.",
+      "constraint": ""
+    },
+    {
+      "column": "AP",
+      "id": "ps_operation_type_default",
+      "descriptor": "ps_operation_type_default|0|0",
+      "name": "Tipo de Operação",
+      "requirement": "Condicional obrigatório",
+      "help": "Escolha uma opção da lista suspensa",
+      "constraint": ""
+    },
+    {
+      "column": "AQ",
+      "id": "ps_ex_tipi_default",
+      "descriptor": "ps_ex_tipi_default|0|0",
+      "name": "EX TIPI (tabela de exceções IPI)",
+      "requirement": "Condicional obrigatório",
+      "help": "Alguns NCMS tem exceção relacionada à taxa sobre produtos industrializados. Se o NCM informado exigir essas informações, o vendedor precisa preenchê-las.",
+      "constraint": ""
+    },
+    {
+      "column": "AR",
+      "id": "ps_fci_num_default",
+      "descriptor": "ps_fci_num_default|0|0",
+      "name": "Nr. de controle da FCI",
+      "requirement": "Condicional obrigatório",
+      "help": "O Número de Controle da FCI (Ficha de Conteúdo de Importação) é um identificador único para cada FCI de importação, exigido na NF-e para garantir o cumprimento das leis tributárias brasileiras.",
+      "constraint": ""
+    },
+    {
+      "column": "AS",
+      "id": "ps_recopi_num_default",
+      "descriptor": "ps_recopi_num_default|0|0",
+      "name": "Nr. RECOPI",
+      "requirement": "Condicional obrigatório",
+      "help": "O Sistema de Registro e Controle das Operações com Papel Imune provê o prévio reconhecimento da não incidência do imposto e o registro das operações realizadas com o papel destinado à impressão de livro, jornal ou periódico (papel imune).",
+      "constraint": ""
+    },
+    {
+      "column": "AT",
+      "id": "ps_additional_info_default",
+      "descriptor": "ps_additional_info_default|0|0",
+      "name": "Informações adicionais do produto",
+      "requirement": "Condicional obrigatório",
+      "help": "Inclua informações relevantes para constar na Nota Fiscal.",
+      "constraint": ""
+    },
+    {
+      "column": "AU",
+      "id": "sl_label_product_is_grouped_item",
+      "descriptor": "sl_label_product_is_grouped_item|0|0",
+      "name": "Produto é um item agrupável",
+      "requirement": "Condicional obrigatório",
+      "help": "Escolha uma opção da lista suspensa",
+      "constraint": ""
+    },
+    {
+      "column": "AV",
+      "id": "sl_label_grouped_item_gtin_sscc",
+      "descriptor": "sl_label_grouped_item_gtin_sscc|0|0",
+      "name": "GTIN da Unidade Tributável",
+      "requirement": "Condicional obrigatório",
+      "help": "Exemplo: O item é uma caixa, que contém 6 pacotes. Cada pacote contém 6 latas de refrigerante. Por favor, informe o código GRAI GTIN SSCC para a caixa.",
+      "constraint": ""
+    },
+    {
+      "column": "AW",
+      "id": "sl_label_grouped_item_qty",
+      "descriptor": "sl_label_grouped_item_qty|0|0",
+      "name": "Quantidade da Unidade Tributável",
+      "requirement": "Condicional obrigatório",
+      "help": "Exemplo: O pacote contém 6 latas de refrigerante. Se você estiver vendendo um pacote de 6 latas (fardo) ou uma lata única (unidade), insira 6.",
+      "constraint": ""
+    },
+    {
+      "column": "AX",
+      "id": "sl_label_grouped_item_measure_unity",
+      "descriptor": "sl_label_grouped_item_measure_unity|0|0",
+      "name": "Unidade de medida do item agrupável",
+      "requirement": "Condicional obrigatório",
+      "help": "Exemplo: O pacote contém 6 latas de refrigerante. Se você estiver vendendo um pacote de 6 latas (fardo) ou uma lata única (unidade), insira UNI referente a lata individual.",
+      "constraint": ""
+    },
+    {
+      "column": "AY",
+      "id": "et_title_reason",
+      "descriptor": "et_title_reason|0|0",
+      "name": "Motivo da Falha",
+      "requirement": "",
+      "help": "",
+      "constraint": ""
+    }
+  ]
+}

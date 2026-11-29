@@ -1,0 +1,156 @@
+{
+  "rows": [
+    {
+      "product_id": "estampa-001",
+      "title": "Camiseta infantil",
+      "description": "Camiseta de algodão",
+      "category_id": "categoria-a-confirmar",
+      "attributes": {
+        "material": "100% algodão"
+      },
+      "images": [
+        "capa.jpg",
+        "medidas.jpg"
+      ],
+      "package": {
+        "weight_kg": 0.2,
+        "length_cm": 25,
+        "width_cm": 20,
+        "height_cm": 3
+      },
+      "colors": [
+        {
+          "name": "Branca",
+          "image": "Branca.jpg"
+        },
+        {
+          "name": "Preta",
+          "image": "Preta.jpg"
+        }
+      ],
+      "sizes": [
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14",
+        "16"
+      ],
+      "variants": [
+        {
+          "sku": "CAM-Branca-4",
+          "color": "Branca",
+          "size": "4",
+          "gtin": "0000000000017",
+          "price": 49.9,
+          "stock": 10
+        },
+        {
+          "sku": "CAM-Branca-6",
+          "color": "Branca",
+          "size": "6",
+          "gtin": "0000000000024",
+          "price": 49.9,
+          "stock": 10
+        },
+        {
+          "sku": "CAM-Branca-8",
+          "color": "Branca",
+          "size": "8",
+          "gtin": "0000000000031",
+          "price": 49.9,
+          "stock": 10
+        },
+        {
+          "sku": "CAM-Branca-10",
+          "color": "Branca",
+          "size": "10",
+          "gtin": "0000000000048",
+          "price": 49.9,
+          "stock": 10
+        },
+        {
+          "sku": "CAM-Branca-12",
+          "color": "Branca",
+          "size": "12",
+          "gtin": "0000000000055",
+          "price": 49.9,
+          "stock": 10
+        },
+        {
+          "sku": "CAM-Branca-14",
+          "color": "Branca",
+          "size": "14",
+          "gtin": "0000000000062",
+          "price": 49.9,
+          "stock": 10
+        },
+        {
+          "sku": "CAM-Branca-16",
+          "color": "Branca",
+          "size": "16",
+          "gtin": "0000000000079",
+          "price": 49.9,
+          "stock": 10
+        },
+        {
+          "sku": "CAM-Preta-4",
+          "color": "Preta",
+          "size": "4",
+          "gtin": "0000000000086",
+          "price": 49.9,
+          "stock": 10
+        },
+        {
+          "sku": "CAM-Preta-6",
+          "color": "Preta",
+          "size": "6",
+          "gtin": "0000000000093",
+          "price": 49.9,
+          "stock": 10
+        },
+        {
+          "sku": "CAM-Preta-8",
+          "color": "Preta",
+          "size": "8",
+          "gtin": "0000000000109",
+          "price": 49.9,
+          "stock": 10
+        },
+        {
+          "sku": "CAM-Preta-10",
+          "color": "Preta",
+          "size": "10",
+          "gtin": "0000000000116",
+          "price": 49.9,
+          "stock": 10
+        },
+        {
+          "sku": "CAM-Preta-12",
+          "color": "Preta",
+          "size": "12",
+          "gtin": "0000000000123",
+          "price": 49.9,
+          "stock": 10
+        },
+        {
+          "sku": "CAM-Preta-14",
+          "color": "Preta",
+          "size": "14",
+          "gtin": "0000000000130",
+          "price": 49.9,
+          "stock": 10
+        },
+        {
+          "sku": "CAM-Preta-16",
+          "color": "Preta",
+          "size": "16",
+          "gtin": "0000000000147",
+          "price": 49.9,
+          "stock": 10
+        }
+      ]
+    }
+  ]
+}
